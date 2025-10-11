@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Сухарики — найсмачніші снеки</title>
+      <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <h1>Сухарики — найсмачніші снеки!</h1>
+
+  </header>
+      <div class="logo-container">
+        <img src="img/logo.png" alt="Логотип Магазину равликів" class="logo" />
+        <span class="logo-text">Сухарики — найсмачніші снеки!</span>
+      </div>
+
+      <nav>
+        <a href="#about">Про нас</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+
+
+
+  <main class="container">
+        <div id="custom-alert" class="custom-alert hidden">
+          <span id="alert-message"></span>
+          <button id="alert-close">×</button>
+        </div>
+        <div id="cards" class="cards-grid" aria-live="polite"></div>
+
+        <template id="card-template">
+          <article class="card">
+            <img class="card__img" alt="" />
+            <div class="card__body">
+              <h2 class="card__title"></h2>
+              <p class="card__desc"></p>
+              <div class="card__footer">
+                <span class="card__price"></span>
+                <button class="card__btn"></button>
+              </div>
+            </div>
+          </article>
+        </template>
+      </main>
+
+    <div class="container" id="contacts">
+      <h2>Контакти</h2>
+      <p>Телефон: +380 99 123 45 67</p>
+      <p>Email: crunchy@snacks.ua</p>
+      <p>Instagram: <a href="#">@crunchy_snacks</a></p>
+      <a href="http://127.0.0.1:5500/second.html">12</a>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 Сухарики.ua — Усі права захищені</p>
+  
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

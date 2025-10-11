@@ -3,22 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+      <title>Сухарики — найсмачніші снеки</title>
+      <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-    <!-- From Uiverse.io by Sergestra --> 
-<button>
-    <div>
-      <span>
-        <p>Hover Me</p><p>:)</p>
-      </span>
-    </div>
-    <div>
-      <span>
-        <p>Thanks</p><p>:D</p>
-      </span>
-    </div>
-  </button>
+  <header>
+    <h1>Сухарики — найсмачніші снеки!</h1>
+    <p>Хрусткі, ароматні, улюблені</p>
+  </header>
+  <main>
+          <div id="cards" class="cards-grid" aria-live="polite"></div>
+
+      <template id="card-template">
+        <article class="card">
+          <img class="card__img" alt="" />
+          <div class="card__body">
+            <h2 class="card__title"></h2>
+            <p class="card__desc"></p>
+            <div class="card__footer">
+              <span class="card__price"></span>
+              <button class="card__btn">Buy</button>
+            </div>
+          </div>
+        </article>
+      </template>
+    </main>
+
+
+  <nav>
+    <a href="#about">Про нас</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+
+  <div class="container" id="about">
+    <h2>Про нас</h2>
     
+  </div>
+
+  <div class="container" id="catalog">
+    <h2>Каталог смаків</h2>
+    <div class="catalog">
+      <div class="card">
+        <h3>Часникові</h3>
+        <p>Класичний аромат, що завжди в тренді!</p>
+        <img src="img\craft1.jpg" alt="Сухарики з часником">
+        <!-- From Uiverse.io by MuhammadHasann --> 
+<div class="container-button">
+  <div class="hover bt-1"></div>
+  <div class="hover bt-2"></div>
+  <div class="hover bt-3"></div>
+  <div class="hover bt-4"></div>
+  <div class="hover bt-5"></div>
+  <div class="hover bt-6"></div>
+  <button></button>
+</div>
+        
+      </div>
+      <div class="card">
+        <h3>Сирні</h3>
+        <p>Ніжний смак із хрустким ефектом.</p>
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSU14aAMFo0MvJrTKGiCnR0tXFrZfu0b98hlf5fLycGRMHT9M5tt-KLVG6IHyIVRVcLmsAuZ4gxX7QSF9-yfE4v3DfBkS8eKyzdMlnk2p6xfaUXIR8Mhp03Y9i0pzwvB-52Y3Q6jxs&usqp=CAc" alt="Сухарики з сиром">
+        <!-- From Uiverse.io by MuhammadHasann --> 
+<div class="container-button">
+  <div class="hover bt-1"></div>
+  <div class="hover bt-2"></div>
+  <div class="hover bt-3"></div>
+  <div class="hover bt-4"></div>
+  <div class="hover bt-5"></div>
+  <div class="hover bt-6"></div>
+  <button></button>
+</div>
+        
+      </div>
+      <div class="card">
+        <h3>З беконом</h3>
+        <p>Найкращий вибір для справжніх гурманів.</p>
+        <img src="" alt="Сухарики з беконом">
+        <!-- From Uiverse.io by MuhammadHasann --> 
+<div class="container-button">
+  <div class="hover bt-1"></div>
+  <div class="hover bt-2"></div>
+  <div class="hover bt-3"></div>
+  <div class="hover bt-4"></div>
+  <div class="hover bt-5"></div>
+  <div class="hover bt-6"></div>
+  <button></button>
+</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="contacts">
+    <h2>Контакти</h2>
+    <p>Телефон: +380 99 123 45 67</p>
+    <p>Email: crunchy@snacks.ua</p>
+    <p>Instagram: <a href="#">@crunchy_snacks</a></p>
+    <a href="http://127.0.0.1:5500/second.html">12</a>
+  </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 Сухарики.ua — Усі права захищені</p>
+  
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
