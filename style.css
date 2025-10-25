@@ -1,187 +1,439 @@
- 
-  /* From Uiverse.io by Praashoo7 */ 
-.input {
-  border: none;
-  outline: none;
-  border-radius: 15px;
-  padding: 1em;
-  background-color: #ccc;
-  box-shadow: inset 2px 5px 10px rgba(0,0,0,0.3);
-  transition: 300ms ease-in-out;
+/* Базовий стиль — простий, як шкільний бутерброд */
+body {
+  background-color: #fff9f0;
+  color: #333;
+  font-family: 'Trebuchet MS', sans-serif;
+  margin: 0;
 }
 
-.input:focus {
-  background-color: white;
-  transform: scale(1.05);
-  box-shadow: 13px 13px 100px #969696,
-             -13px -13px 100px #ffffff;
+header {
+  background: linear-gradient(90deg, #ffcc70, #ff7e5f);
+  color: #fff;
+  padding: 20px;
+  text-align: center;
 }
-/* From Uiverse.io by MuhammadHasann */ 
-.container-button {
+
+header h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 15px;
+}
+
+nav a {
+  color: #fff;
+  font-weight: bold;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  margin: auto;
+  max-width: 900px;
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #ff7e5f;
+  text-align: center;
+}
+
+.cards-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
-  grid-template-areas: "bt-1 bt-2 bt-3"
-    "bt-4 bt-5 bt-6";
-  position: relative;
-  perspective: 800;
-  padding: 0;
-  width: 185px;
-  height: 50px;
-  transition: all 0.3s ease-in-out;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin-top: 30px;
 }
 
-.container-button:active {
-  transform: scale(0.95);
+.card {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 260px;
+  min-height: 380px;
+  border-radius: 8px;
+  padding: 16px;
+
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s;
 }
 
-.hover {
-  position: absolute;
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card__img {
+  background-color: #ffe9d6;
+  border-radius: 6px;
+  height: 150px;
+  object-fit: cover;
   width: 100%;
-  height: 100%;
-  z-index: 200;
+
+  /* місце для фото */
 }
 
-.bt-1 {
-  grid-area: bt-1;
+.card__title {
+  color: #ff7e5f;
+  font-size: 1.2em;
+  margin: 5px 0 5px;
 }
 
-.bt-2 {
-  grid-area: bt-2;
+.card__desc {
+  font-size: 0.95em;
+  margin-bottom: 10px;
 }
 
-.bt-3 {
-  grid-area: bt-3;
+.card__footer {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
 }
 
-.bt-4 {
-  grid-area: bt-4;
+.card__price {
+  color: #ff7e5f;
+  font-weight: bold;
 }
 
-.bt-5 {
-  grid-area: bt-5;
-}
-
-.bt-6 {
-  grid-area: bt-6;
-}
-
-.bt-1:hover ~ button {
-  transform: rotateX(15deg) rotateY(-15deg) rotateZ(0deg);
-  box-shadow: -2px -2px #18181888;
-}
-
-.bt-1:hover ~ button::after {
-  animation: shake 0.5s ease-in-out 0.3s;
-  text-shadow: -2px -2px #18181888;
-}
-
-.bt-3:hover ~ button {
-  transform: rotateX(15deg) rotateY(15deg) rotateZ(0deg);
-  box-shadow: 2px -2px #18181888;
-}
-
-.bt-3:hover ~ button::after {
-  animation: shake 0.5s ease-in-out 0.3s;
-  text-shadow: 2px -2px #18181888;
-}
-
-.bt-4:hover ~ button {
-  transform: rotateX(-15deg) rotateY(-15deg) rotateZ(0deg);
-  box-shadow: -2px 2px #18181888;
-}
-
-.bt-4:hover ~ button::after {
-  animation: shake 0.5s ease-in-out 0.3s;
-  text-shadow: -2px 2px #18181888;
-}
-
-.bt-6:hover ~ button {
-  transform: rotateX(-15deg) rotateY(15deg) rotateZ(0deg);
-  box-shadow: 2px 2px #18181888;
-}
-
-.bt-6:hover ~ button::after {
-  animation: shake 0.5s ease-in-out 0.3s;
-  text-shadow: 2px 2px #18181888;
-}
-
-.hover:hover ~ button::before {
-  background: transparent;
-}
-
-.hover:checked ~ button::after {
-  content: "дякую";
-  top: -150%;
-  transform: translate(-50%, 0);
-  font-size: 34px;
-  color: #f19c2b;
-}
-
-button {
-  position: absolute;
-  padding: 0;
-  width: 185px;
-  height: 50px;
-  background: transparent;
-  font-size: 17px;
-  font-weight: 900;
-  border: 3px solid #f39923;
-  border-radius: 12px;
-  transition: all 0.3s ease-in-out;
-}
-
-button::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 185px;
-  height: 50px;
-  background-color: #f5ae51;
-  border-radius: 12px;
-  transition: all 0.3s ease-in-out;
-  z-index: -1;
-}
-
-button::after {
-  content: "додати в кошик ";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 185px;
-  height: 50px;
-  background-color: transparent;
-  font-size: 17px;
-  font-weight: 900;
-  line-height: 47px;
-  color: #ffffff;
+.card__btn {
+  background-color: #ff7e5f;
   border: none;
-  border-radius: 12px;
-  transition: all 0.3s ease-in-out;
-  z-index: 2;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 15px;
+  transition: background 0.2s;
 }
 
-@keyframes shake {
-  0% {
-    left: 45%;
+.card__btn:hover {
+  background-color: #ff9a6c;
+}
+
+.card__btn.added {
+  background: #28a745;
+  transform: scale(1.05);
+}
+
+.modal {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  width: 300px;
+}
+
+.modal-content input,
+.modal-content textarea {
+  margin: 8px 0;
+  padding: 8px;
+  width: 90%;
+}
+
+.close {
+  cursor: pointer;
+  float: right;
+  font-size: 20px;
+}
+
+#btn-order,
+#submit {
+  background-color: #ff7e5f;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 15px;
+  transition: background 0.2s;
+}
+
+footer {
+  background: linear-gradient(90deg, #ffcc70, #ff7e5f);
+  color: #fff;
+  padding: 40px 20px;
+  font-size: 0.95em;
+  box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1 1 250px;
+}
+
+.footer-left ul,
+.footer-center ul,
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-left li,
+.footer-center li,
+.footer-right li {
+  margin: 8px 0;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+}
+
+.footer a:hover {
+  color: #ff9a6c;
+}
+
+.footer-center li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #ff7e5f;
+  margin-right: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.footer-center li a:hover {
+  background-color: #ff9a6c;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.footer-left p,
+.footer-right p {
+  margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 
-  25% {
-    left: 54%;
+  .footer-center li a {
+    margin-right: 5px;
+    margin-bottom: 5px;
   }
+}
 
-  50% {
-    left: 48%;
-  }
 
-  75% {
-    left: 52%;
-  }
+header {
+  background: linear-gradient(90deg, #ffcc70, #ff7e5f);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+}
 
-  100% {
-    left: 50%;
-  }
+.header-left h1 {
+  margin: 0;
+  font-size: 1.5em;
+}
+
+.header-center a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+.header-center a:hover {
+  text-decoration: underline;
+}
+
+.header-right button {
+  background: #fff;
+  color: #ff7e5f;
+  border: none;
+  padding: 6px 12px;
+  margin-left: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.header-right button:hover {
+  background: #ffe9d6;
+}
+
+#main_photo {
+  display: block;
+  width: 100vw;
+  /* повна ширина екрану */
+  height: auto;
+  /* зберігаємо пропорції */
+  margin: 0;
+  /* прибираємо відступи */
+  cursor: zoom-out;
+}
+
+#about {
+  background-color: #fff3e0;
+  /* ніжний фон */
+  padding: 40px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* легкий підйом */
+  margin: 40px auto;
+  max-width: 800px;
+  line-height: 1.7;
+  /* робимо текст “дихаючим” */
+  font-size: 1.05em;
+  color: #5a3e1b;
+  /* коричнево-помаранчевий для теплоти */
+}
+
+#about h2 {
+  text-align: center;
+  color: #ff7e5f;
+  margin-bottom: 20px;
+  font-size: 2em;
+  letter-spacing: 1px;
+}
+
+#about p {
+  text-align: justify;
+  text-indent: 1.5em;
+  /* перший рядок відступ */
+}
+
+#about p strong {
+  color: #ff7e5f;
+  /* виділити важливе */
+}
+
+#about p em {
+  font-style: italic;
+  /* для акценту */
+}
+
+/* Кошик */
+.cart-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item .item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item .item-title {
+  font-weight: bold;
+  color: #ff7e5f;
+}
+
+.cart-item .item-price {
+  color: #5a3e1b;
+}
+
+.cart-item .item-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-item .qty-btn {
+  background: #ff7e5f;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.cart-item .qty-btn:hover {
+  background: #ff9a6c;
+}
+
+.cart-item .remove-btn {
+  background: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.cart-item .remove-btn:hover {
+  background: #c82333;
+}
+
+.cart-total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 10px;
+}
+
+.checkout-btn {
+  background-color: #ff7e5f;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  padding: 8px 15px;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+
+.checkout-btn:hover {
+  background-color: #ff9a6c;
 }

@@ -1,112 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Сухарики — найсмачніші снеки</title>
-      <link rel="stylesheet" href="style.css">
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Сухарики — найсмачніші снеки</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-</head>
-<body>
-  <header>
-    <h1>Сухарики — найсмачніші снеки!</h1>
-    <p>Хрусткі, ароматні, улюблені</p>
-  </header>
-  <main>
-          <div id="cards" class="cards-grid" aria-live="polite"></div>
+  <body>
+    <header>
+      <div class="header-left">
+        <h1>Сухарики.ua</h1>
+      </div>
 
-      <template id="card-template">
-        <article class="card">
-          <img class="card__img" alt="" />
-          <div class="card__body">
-            <h2 class="card__title"></h2>
-            <p class="card__desc"></p>
-            <div class="card__footer">
-              <span class="card__price"></span>
-              <button class="card__btn">Buy</button>
+      <nav class="header-center">
+        <a href="#home">Головна</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+
+      <div class="header-right">
+        <button id="btn-cart">🛒 Кошик (<span id="cart-count">0</span>)</button>
+      </div>
+    </header>
+
+    <main>
+      <img
+        id="main_photo"
+        src="./img/main.jpg"
+        alt="Головне фото"
+        width="1935"
+        height="630"
+      />
+
+      <section id="catalog" class="container">
+        <h2>Каталог смаків</h2>
+        <div id="cards" class="cards-grid" aria-live="polite"></div>
+
+        <!-- Шаблон картки товару -->
+        <template id="card-template">
+          <article class="card">
+            <img class="card__img" alt="Фото сухариків" />
+            <div class="card__body">
+              <h3 class="card__title"></h3>
+              <p class="card__desc"></p>
+              <div class="card__footer">
+                <span class="card__price"></span>
+                <button class="card__btn">Купити</button>
+              </div>
             </div>
-          </div>
-        </article>
-      </template>
+          </article>
+        </template>
+      </section>
     </main>
-
-
-  <nav>
-    <a href="#about">Про нас</a>
-    <a href="#catalog">Каталог</a>
-    <a href="#contacts">Контакти</a>
-  </nav>
-
-  <div class="container" id="about">
-    <h2>Про нас</h2>
-    
-  </div>
-
-  <div class="container" id="catalog">
-    <h2>Каталог смаків</h2>
-    <div class="catalog">
-      <div class="card">
-        <h3>Часникові</h3>
-        <p>Класичний аромат, що завжди в тренді!</p>
-        <img src="img\craft1.jpg" alt="Сухарики з часником">
-        <!-- From Uiverse.io by MuhammadHasann --> 
-<div class="container-button">
-  <div class="hover bt-1"></div>
-  <div class="hover bt-2"></div>
-  <div class="hover bt-3"></div>
-  <div class="hover bt-4"></div>
-  <div class="hover bt-5"></div>
-  <div class="hover bt-6"></div>
-  <button></button>
-</div>
-        
+    <section id="about" class="container">
+      <h2>Про нас</h2>
+      <p>
+        Ми використовуємо тільки натуральні компоненти природного походження!
+        Завдяки хмелевим закваскам хліб «Житня Сила» — це живий та здоровий
+        продукт. У нього чудовий смак і аромат, ситість та водночас легкість,
+        користь, збереженість. Ми принципово використувуємо хліб без: штучних
+        розпушувачів штучних консервантів поліпшувачів смаку ароматизаторів
+        хімічних домішок харчових добавок геномодифікованих продуктів
+      </p>
+    </section>
+    <footer>
+      <div class="footer-container" id="contacts">
+        <div class="footer-left">
+          <ul>
+            <li>
+              📞 Телефон: <a href="tel:+380991234567">+380 99 123 45 67</a>
+            </li>
+            <li>
+              📧 Email: <a href="mailto:crunchy@snacks.ua">crunchy@snacks.ua</a>
+            </li>
+            <li>📸 Instagram: <a href="#">@crunchy_snacks</a></li>
+          </ul>
+        </div>
+        <div class="footer-right">
+          <p>&copy; 2025 Сухарики.ua — Усі права захищені</p>
+          <p>Проєкт створено учнем школи програмування 💻</p>
+        </div>
       </div>
-      <div class="card">
-        <h3>Сирні</h3>
-        <p>Ніжний смак із хрустким ефектом.</p>
-        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSU14aAMFo0MvJrTKGiCnR0tXFrZfu0b98hlf5fLycGRMHT9M5tt-KLVG6IHyIVRVcLmsAuZ4gxX7QSF9-yfE4v3DfBkS8eKyzdMlnk2p6xfaUXIR8Mhp03Y9i0pzwvB-52Y3Q6jxs&usqp=CAc" alt="Сухарики з сиром">
-        <!-- From Uiverse.io by MuhammadHasann --> 
-<div class="container-button">
-  <div class="hover bt-1"></div>
-  <div class="hover bt-2"></div>
-  <div class="hover bt-3"></div>
-  <div class="hover bt-4"></div>
-  <div class="hover bt-5"></div>
-  <div class="hover bt-6"></div>
-  <button></button>
-</div>
-        
-      </div>
-      <div class="card">
-        <h3>З беконом</h3>
-        <p>Найкращий вибір для справжніх гурманів.</p>
-        <img src="" alt="Сухарики з беконом">
-        <!-- From Uiverse.io by MuhammadHasann --> 
-<div class="container-button">
-  <div class="hover bt-1"></div>
-  <div class="hover bt-2"></div>
-  <div class="hover bt-3"></div>
-  <div class="hover bt-4"></div>
-  <div class="hover bt-5"></div>
-  <div class="hover bt-6"></div>
-  <button></button>
-</div>
+    </footer>
+
+    <!-- Модалка кошика -->
+    <div id="cart-modal" class="modal hidden">
+      <div class="modal-content">
+        <span id="close-cart" class="close">&times;</span>
+        <h3>Ваш кошик</h3>
+        <ul id="cart-list"></ul>
+        <button id="btn-order">📦 Оформити замовлення</button>
       </div>
     </div>
-  </div>
 
-  <div class="container" id="contacts">
-    <h2>Контакти</h2>
-    <p>Телефон: +380 99 123 45 67</p>
-    <p>Email: crunchy@snacks.ua</p>
-    <p>Instagram: <a href="#">@crunchy_snacks</a></p>
-    <a href="http://127.0.0.1:5500/second.html">12</a>
-  </div>
-  </main>
-  <footer>
-    <p>&copy; 2025 Сухарики.ua — Усі права захищені</p>
-  
-  </footer>
-  <script src="script.js"></script>
-</body>
+    <!-- Модалка оформлення -->
+    <div id="order-modal" class="modal hidden">
+      <div class="modal-content">
+        <span id="close-order" class="close">&times;</span>
+        <h3>Оформлення замовлення</h3>
+        <form id="order-form">
+          <input type="text" name="name" placeholder="Ваше ім’я" required />
+          <input type="tel" name="phone" placeholder="Телефон" required />
+          <textarea
+            name="address"
+            placeholder="Адреса доставки"
+            required
+          ></textarea>
+          <button type="submit" id="submit">Підтвердити</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
 </html>
